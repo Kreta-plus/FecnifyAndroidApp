@@ -1,17 +1,32 @@
 {
-  "versionCode": 13,
-  "versionName": "3.0",
-  "date": "2026-11-16",
+  "versionCode": 14,
+  "versionName": "3.1",
+  "date": "2026-12-14",
   "minSdk": 26,
-  "apk": "Fecnify-3.0.apk",
-  "size": 9803600,
-  "sha256": "a11f689e3a48b929083c7c5b65e5e51d2535589342a3b8adf3613fdc25be9dec",
+  "apk": "Fecnify-3.1.apk",
+  "size": 9869136,
+  "sha256": "6e25e131fb7aa70185076c81ee0a9cb3c6194b2a41f3ee1129742286d94cc023",
   "signer": "e47c0640f962a93392486cba85185710c44f48ddde9ee16834b8af36a2708a31",
   "notes": [
-    "Új: a ZsírKréta új neve Fecnify, új logóval",
-    "A belépésed és a beállításaid átkerültek a régi appból, minden ugyanúgy működik"
+    "Új: összekötve a webes verzióval, a beállításaid és a közös felírások mindenhol ugyanazok",
+    "Új: belépés e-mail címmel, és e-mail cím csatolása a Beállításokban",
+    "Új: közös házi és dolgozat felírása az osztálynak vagy a csoportnak",
+    "Új: a kezdőlap elrendezése szerkeszthető",
+    "Az órarend ujjal lapozható, és gyorsabb lett a frissítés"
   ],
   "versions": [
+    {
+      "versionCode": 14,
+      "versionName": "3.1",
+      "date": "2026-12-14",
+      "notes": [
+        "Új: összekötve a webes verzióval, a beállításaid és a közös felírások mindenhol ugyanazok",
+        "Új: belépés e-mail címmel, és e-mail cím csatolása a Beállításokban",
+        "Új: közös házi és dolgozat felírása az osztálynak vagy a csoportnak",
+        "Új: a kezdőlap elrendezése szerkeszthető",
+        "Az órarend ujjal lapozható, és gyorsabb lett a frissítés"
+      ]
+    },
     {
       "versionCode": 13,
       "versionName": "3.0",
