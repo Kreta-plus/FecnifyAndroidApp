@@ -1,20 +1,34 @@
 {
-  "versionCode": 14,
-  "versionName": "3.1",
-  "date": "2026-12-14",
+  "versionCode": 15,
+  "versionName": "3.2",
+  "date": "2026-12-20",
   "minSdk": 26,
-  "apk": "Fecnify-3.1.apk",
-  "size": 9869136,
-  "sha256": "6e25e131fb7aa70185076c81ee0a9cb3c6194b2a41f3ee1129742286d94cc023",
+  "apk": "Fecnify-3.2.apk",
+  "size": 9981683,
+  "sha256": "0fa8d78fda038cc3d7f6efcc022b6f668d82f8df0c2b9103bfdbbc98034079f8",
   "signer": "e47c0640f962a93392486cba85185710c44f48ddde9ee16834b8af36a2708a31",
   "notes": [
-    "Új: összekötve a webes verzióval, a beállításaid és a közös felírások mindenhol ugyanazok",
-    "Új: belépés e-mail címmel, és e-mail cím csatolása a Beállításokban",
-    "Új: közös házi és dolgozat felírása az osztálynak vagy a csoportnak",
-    "Új: a kezdőlap elrendezése szerkeszthető",
-    "Az órarend ujjal lapozható, és gyorsabb lett a frissítés"
+    "Új: a Fecnify új címe a naplo.fecnify.hu",
+    "Új: Fecnify menüikonok (alapértelmezett), a régi Klasszikus a Beállításokban választható",
+    "Új: a bizonyítvány-kép (story) szerkesztő ugyanúgy testreszabható, mint a weben",
+    "Új: a tárolt adataid letölthetők a Beállításokban",
+    "Új: jelszó megjelenítése, és jelszó-megerősítés a fiók fontos módosításainál, mint a weben",
+    "Új: felhasználó-szűrők a fejlesztői oldalon"
   ],
   "versions": [
+    {
+      "versionCode": 15,
+      "versionName": "3.2",
+      "date": "2026-12-20",
+      "notes": [
+        "Új: a Fecnify új címe a naplo.fecnify.hu",
+        "Új: Fecnify menüikonok (alapértelmezett), a régi Klasszikus a Beállításokban választható",
+        "Új: a bizonyítvány-kép (story) szerkesztő ugyanúgy testreszabható, mint a weben",
+        "Új: a tárolt adataid letölthetők a Beállításokban",
+        "Új: jelszó megjelenítése, és jelszó-megerősítés a fiók fontos módosításainál, mint a weben",
+        "Új: felhasználó-szűrők a fejlesztői oldalon"
+      ]
+    },
     {
       "versionCode": 14,
       "versionName": "3.1",
